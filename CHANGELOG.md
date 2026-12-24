@@ -6,6 +6,12 @@ All notable changes to Portal is documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Project icon (`medias/icon.svg`, `medias/icon.png`), shown in the README and on PowerShell Gallery
+
 ## [0.5.1]
 
 ### Changed

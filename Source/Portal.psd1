@@ -112,7 +112,7 @@
             ProjectUri   = 'https://github.com/VouDoo/Portal'
 
             # A URL to an icon representing this module.
-            # IconUri = ''
+            IconUri      = 'https://raw.githubusercontent.com/VouDoo/Portal/main/medias/icon.png'
 
             # ReleaseNotes of this module
             ReleaseNotes = 'https://github.com/VouDoo/Portal/releases'

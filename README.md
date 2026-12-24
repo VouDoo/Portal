@@ -1,4 +1,4 @@
-# Portal
+# <img src="medias/icon.svg" alt="" width="48" align="top"> Portal
 
 [![PowerShell Gallery Version](https://img.shields.io/powershellgallery/v/Portal)](https://www.powershellgallery.com/packages/Portal)
 [![PowerShell Gallery Downloads](https://img.shields.io/powershellgallery/dt/Portal)](https://www.powershellgallery.com/packages/Portal)
